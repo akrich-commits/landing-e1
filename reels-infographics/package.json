@@ -1,0 +1,13 @@
+{
+  "name": "reels-infographics",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "export": "node export.mjs",
+    "serve": "python3 -m http.server 4177 --bind 127.0.0.1"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^24.2.0"
+  }
+}
